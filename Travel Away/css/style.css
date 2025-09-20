@@ -1,0 +1,67 @@
+body{
+    background-color: #2C314F;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.logo{
+display: flex;
+margin-left: 50px;
+gap: 30px;
+color: white;
+}
+.menu{
+    display: flex;
+    margin-left: 150px;
+    gap: 20px;
+    list-style: none;
+    font-size:20px;
+}
+.login{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    margin-left: 180px;
+
+}
+.retangulo{
+background-color: orange;
+font-size: 20px;
+border-radius: 4px;
+padding:5px 20px;
+
+ font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.texto1{
+    font-size:90px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+margin-left: 90px;
+list-style: none;
+color: orange;
+display: flex;
+margin-top: 10px;
+gap: 150px;
+}
+.texto1 button{
+    font-size: 80px;
+}
+
+.texto2{
+font-size: 20px;;
+margin-left: 90px;
+list-style: none;
+color: white;
+gap: 150px;
+margin-bottom: 50px;
+}
+.texto3{
+    font-size: 20px;
+   margin-bottom: 30px;
+    margin-left:90px ;
+    list-style: none;
+    color: white;
+}
+.aplicativo{
+ list-style: none;
+ margin-left: 90px;
+}
